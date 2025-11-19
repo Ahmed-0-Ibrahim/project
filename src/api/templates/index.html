@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-powered Education and Career Guidance Platform - منصة التوجيه التعليمي والمهني</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>🤖 منصة التوجيه التعليمي والمهني</h1>
+            <p class="subtitle">AI-powered Education & Career Guidance Platform</p>
+            <div class="language-toggle">
+                <button id="lang-ar" class="lang-btn active" onclick="setLanguage('ar')">العربية</button>
+                <button id="lang-en" class="lang-btn" onclick="setLanguage('en')">English</button>
+            </div>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <div class="message-content">
+                    <div class="message-text">
+                        <span id="welcome-ar">مرحباً! أنا منصة التوجيه التعليمي والمهني المدعومة بالذكاء الاصطناعي. كيف يمكنني مساعدتك في رحلتك التعليمية والمهنية اليوم؟</span>
+                        <span id="welcome-en" style="display: none;">Hello! I'm your AI-powered Education and Career Guidance Platform. How can I help you with your educational and career journey today?</span>
+                    </div>
+                    <div class="message-time"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="chat-input-container">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    id="messageInput" 
+                    placeholder="اكتب رسالتك هنا... / Type your message here..."
+                    onkeypress="handleKeyPress(event)"
+                >
+                <button id="sendButton" onclick="sendMessage()">
+                    <span>إرسال</span>
+                    <span style="display: none;">Send</span>
+                </button>
+            </div>
+            <div class="quick-actions">
+                <button class="quick-btn" onclick="sendQuickMessage('كيف يمكنني تعلم البرمجة؟')">
+                    <span class="ar-text">تعلم البرمجة</span>
+                    <span class="en-text" style="display: none;">Learn Programming</span>
+                </button>
+                <button class="quick-btn" onclick="sendQuickMessage('أنشئ لي خطة دراسية')">
+                    <span class="ar-text">خطة دراسية</span>
+                    <span class="en-text" style="display: none;">Study Plan</span>
+                </button>
+                <button class="quick-btn" onclick="sendQuickMessage('أعطني توصيات')">
+                    <span class="ar-text">توصيات</span>
+                    <span class="en-text" style="display: none;">Recommendations</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="loading" id="loading" style="display: none;">
+        <div class="loading-spinner"></div>
+        <span class="ar-text">جاري المعالجة...</span>
+        <span class="en-text" style="display: none;">Processing...</span>
+    </div>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
+

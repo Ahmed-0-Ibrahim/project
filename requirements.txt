@@ -1,0 +1,29 @@
+# Core Dependencies
+flask==2.3.3
+flask-cors==4.0.0
+python-dotenv==1.0.0
+
+# LLM and AI
+openai==0.28.1
+sentence-transformers==2.2.2
+transformers==4.35.0
+torch==2.1.0
+
+# Vector Databases
+pinecone-client==2.2.4
+weaviate-client==3.25.3
+
+# Evaluation Metrics
+nltk==3.8.1
+bert-score==0.3.13
+
+# Language Support
+googletrans==4.0.0rc1
+
+# Utilities
+numpy==1.24.3
+requests==2.31.0
+
+# Optional: For production deployment
+gunicorn==21.2.0
+

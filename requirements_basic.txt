@@ -1,0 +1,20 @@
+# Basic Requirements for GUI Chat Application
+# These are the minimum required packages to run the GUI
+
+# Core Web Framework (for API server)
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# HTTP Requests (for GUI to communicate with API)
+requests>=2.31.0
+
+# Note: Tkinter comes built-in with Python, no installation needed
+
+# Optional: For full LLM features, install:
+# openai>=0.28.0
+# sentence-transformers>=2.2.0
+# numpy>=1.24.0
+
